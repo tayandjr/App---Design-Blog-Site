@@ -8,5 +8,3 @@ admin = Admin()
 class User(db.Model):
     UserID = db.Column(db.Integer, primary_key=True)
     username = db.Column(db.String(32), nullable=False)
-
-    
